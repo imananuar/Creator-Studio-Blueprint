@@ -1,0 +1,23 @@
+:root {
+  /* Dynamically overridden per channel/company by studio-motion */
+  --brand-primary: #0F172A;
+  --brand-secondary: #FACC15;
+  --brand-accent: #38BDF8;
+  --brand-bg: #F8F5EE;
+  --brand-surface: #FFFFFF;
+  --brand-text: #0F172A;
+  --brand-muted: #64748B;
+
+  /* Harmonization tokens applied to personal miniatures & creator icons */
+  --miniature-stroke: var(--brand-secondary);
+  --miniature-glow: rgba(250, 204, 21, 0.35);
+  --miniature-badge-bg: var(--brand-primary);
+  --miniature-badge-text: var(--brand-surface);
+
+  /* Typography tokens */
+  --font-display: "Inter", "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "JetBrains Mono", "SF Mono", monospace;
+
+  /* Editorial Vox paper grid */
+  --grid-line: rgba(15, 23, 42, 0.07);
+}

@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.0.0",
+  "passport_name": "creator-passport",
+  "description": "Portable personal editing taste, personal branding assets, reusable motion recipes, and public style vault. Strictly zero employer/company IP.",
+  "paths": {
+    "taste_profile": "taste-profile.md",
+    "miniatures_dir": "personal-assets/miniatures",
+    "icons_dir": "personal-assets/icons",
+    "cutouts_dir": "personal-assets/cutouts",
+    "signature_sfx_dir": "personal-assets/signature-sfx",
+    "motion_recipes_dir": "motion-recipes",
+    "style_cards_dir": "style-cards"
+  },
+  "defaults": {
+    "preferred_vibe_tier": "tier1_vox_gsap",
+    "target_lufs": -14.0,
+    "bgm_duck_speaking_db": -16.0,
+    "bgm_idle_db": -9.0,
+    "jump_cut_silence_threshold_ms": 180,
+    "ab_roll_cadence_sec": [2.0, 3.5],
+    "shorts_caption_position": 0.72,
+    "shorts_caption_size": 68
+  },
+  "tool_dependencies": {
+    "required": ["node", "python3", "ffmpeg", "git", "faster-whisper", "editroom"],
+    "tier1_2d": ["hyperframes", "gsap"],
+    "tier2_25d": ["hyperframes", "three"],
+    "tier3_3d": ["blender"]
+  },
+  "personal_assets_inventory": {
+    "miniatures": [],
+    "icons": [],
+    "cutouts": [],
+    "signature_sfx": []
+  }
+}

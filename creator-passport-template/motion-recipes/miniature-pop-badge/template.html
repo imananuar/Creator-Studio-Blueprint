@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Harmonized Personal Miniature Overlay Recipe</title>
+  <link rel="stylesheet" href="../brand-tokens.css" />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      width: 100vw;
+      height: 100vh;
+      background: transparent !important;
+      overflow: hidden;
+      font-family: var(--font-display);
+    }
+    .overlay-anchor {
+      position: absolute;
+      left: 7%;
+      bottom: 28%; /* Safely above 9:16 caption zone */
+      display: flex;
+      align-items: flex-end;
+      gap: 18px;
+    }
+    .miniature-wrap {
+      width: clamp(140px, 20vmin, 240px);
+      filter:
+        drop-shadow(0 6px 0 var(--miniature-stroke))
+        drop-shadow(0 -6px 0 var(--miniature-stroke))
+        drop-shadow(6px 0 0 var(--miniature-stroke))
+        drop-shadow(-6px 0 0 var(--miniature-stroke))
+        drop-shadow(0 18px 28px rgba(0,0,0,0.35));
+      transform-origin: bottom center;
+    }
+    .miniature-wrap img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+    .callout-pill {
+      background: var(--miniature-badge-bg);
+      color: var(--miniature-badge-text);
+      border: 4px solid var(--miniature-stroke);
+      border-radius: 20px;
+      padding: 16px 26px;
+      font-size: clamp(26px, 3.6vmin, 44px);
+      font-weight: 900;
+      box-shadow: 8px 8px 0 var(--miniature-stroke);
+      margin-bottom: 24px;
+    }
+  </style>
+</head>
+<body>
+  <div class="overlay-anchor" id="badge">
+    <div class="miniature-wrap">
+      <img id="miniature-img" src="placeholder-miniature.png" alt="Creator Miniature" />
+    </div>
+    <div class="callout-pill" id="callout-text">KEY TAKEAWAY!</div>
+  </div>
+</body>
+</html>

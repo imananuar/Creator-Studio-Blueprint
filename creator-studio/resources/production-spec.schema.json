@@ -1,0 +1,77 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "CreatorStudioProductionSpec",
+  "type": "object",
+  "required": ["episode_id", "channel", "pillar", "language", "vibe_tier", "identity_blend", "deliverables", "motion_jobs", "shots"],
+  "properties": {
+    "episode_id": { "type": "string" },
+    "channel": { "type": "string" },
+    "pillar": { "type": "string" },
+    "language": { "type": "string" },
+    "vibe_tier": { "enum": ["tier1_vox_gsap", "tier2_three_25d", "tier3_blender_3d", "minimal_clean"] },
+    "identity_blend": {
+      "type": "object",
+      "required": ["mode", "company_palette", "passport_taste_ref"],
+      "properties": {
+        "mode": { "enum": ["personal_led", "co_branded", "company_only"] },
+        "company_palette": { "type": "array", "items": { "type": "string" } },
+        "passport_taste_ref": { "type": "string" },
+        "active_personal_assets": { "type": "array", "items": { "type": "string" } },
+        "palette_harmonization": { "type": "string" }
+      }
+    },
+    "deliverables": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "width", "height", "fps", "target_sec"],
+        "properties": {
+          "id": { "type": "string" },
+          "width": { "type": "integer" },
+          "height": { "type": "integer" },
+          "fps": { "type": "number" },
+          "target_sec": { "type": "number" },
+          "platforms": { "type": "array", "items": { "type": "string" } }
+        }
+      }
+    },
+    "motion_jobs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["job_id", "type", "tier", "deliverables", "duration_frames", "visual_brief", "outputs"],
+        "properties": {
+          "job_id": { "type": "string" },
+          "type": { "enum": ["fullscreen_broll", "alpha_overlay"] },
+          "tier": { "enum": ["tier1_vox_gsap", "tier2_three_25d", "tier3_blender_3d"] },
+          "recipe": { "type": "string" },
+          "deliverables": { "type": "array", "items": { "type": "string" } },
+          "duration_frames": { "type": "integer" },
+          "trigger_keyword": { "type": "string" },
+          "safe_zone": { "type": "string" },
+          "visual_brief": { "type": "string" },
+          "outputs": { "type": "object", "additionalProperties": { "type": "string" } }
+        }
+      }
+    },
+    "shots": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["shot_id", "start_sec", "end_sec", "kind"],
+        "properties": {
+          "shot_id": { "type": "string" },
+          "start_sec": { "type": "number" },
+          "end_sec": { "type": "number" },
+          "keyword": { "type": "string" },
+          "kind": { "enum": ["a_roll", "b_roll_motion", "b_roll_footage"] },
+          "source_clip": { "type": "string" },
+          "source_in_sec": { "type": "number" },
+          "motion_job_id": { "type": "string" },
+          "overlay_job_id": { "type": "string" },
+          "sfx": { "type": "string" }
+        }
+      }
+    }
+  }
+}

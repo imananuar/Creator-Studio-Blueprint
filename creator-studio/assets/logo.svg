@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" fill="none">
+  <!-- 10% safe margin around 28..228 -->
+  <rect x="28" y="28" width="200" height="200" rx="44" fill="#0F172A" stroke="#FACC15" stroke-width="10"/>
+  <!-- Timeline tracks motif -->
+  <rect x="58" y="168" width="140" height="14" rx="7" fill="#38BDF8"/>
+  <rect x="58" y="190" width="96" height="12" rx="6" fill="#FACC15"/>
+  <!-- Play / Prism Studio emblem -->
+  <path d="M98 70L174 114L98 158V70Z" fill="#FACC15"/>
+  <circle cx="176" cy="72" r="14" fill="#F43F5E"/>
+</svg>

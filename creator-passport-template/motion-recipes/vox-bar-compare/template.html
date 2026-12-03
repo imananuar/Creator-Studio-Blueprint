@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Vox Editorial Bar Comparison Recipe</title>
+  <link rel="stylesheet" href="../brand-tokens.css" />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      width: 100vw;
+      height: 100vh;
+      overflow: hidden;
+      background-color: var(--brand-bg);
+      background-image:
+        linear-gradient(to right, var(--grid-line) 1px, transparent 1px),
+        linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px);
+      background-size: 48px 48px;
+      color: var(--brand-text);
+      font-family: var(--font-display);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 8vw;
+    }
+    .kicker {
+      display: inline-block;
+      align-self: flex-start;
+      background: var(--brand-secondary);
+      color: var(--brand-primary);
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      padding: 8px 18px;
+      font-size: clamp(18px, 2.2vmin, 28px);
+      margin-bottom: 20px;
+      transform: translateY(24px);
+      opacity: 0;
+    }
+    h1 {
+      font-size: clamp(42px, 6.2vmin, 84px);
+      line-height: 1.05;
+      font-weight: 900;
+      letter-spacing: -0.03em;
+      margin-bottom: 48px;
+      opacity: 0;
+      transform: translateY(30px);
+    }
+    .rows {
+      display: flex;
+      flex-direction: column;
+      gap: 32px;
+      width: 100%;
+    }
+    .bar-row {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .bar-header {
+      display: flex;
+      justify-content: space-between;
+      font-size: clamp(24px, 3.2vmin, 40px);
+      font-weight: 800;
+    }
+    .track {
+      width: 100%;
+      height: clamp(44px, 6vmin, 76px);
+      background: rgba(15, 23, 42, 0.08);
+      border: 3px solid var(--brand-primary);
+      border-radius: 12px;
+      overflow: hidden;
+      position: relative;
+    }
+    .fill {
+      height: 100%;
+      width: 0%;
+      background: var(--brand-primary);
+      border-right: 4px solid var(--brand-primary);
+    }
+    .bar-row.hero .fill {
+      background: var(--brand-secondary);
+    }
+  </style>
+</head>
+<body>
+  <div class="kicker" id="kicker">REAL-WORLD TEST</div>
+  <h1 id="headline">Range Comparison (KM)</h1>
+  <div class="rows" id="rows">
+    <div class="bar-row hero">
+      <div class="bar-header"><span>Winner Model</span><span class="val" data-target="700">0 KM</span></div>
+      <div class="track"><div class="fill" data-width="92%"></div></div>
+    </div>
+    <div class="bar-row">
+      <div class="bar-header"><span>Competitor A</span><span class="val" data-target="510">0 KM</span></div>
+      <div class="track"><div class="fill" data-width="67%"></div></div>
+    </div>
+  </div>
+  <!-- Opus connects GSAP timeline synced to HyperFrames window.__setFrame(frame, fps) -->
+</body>
+</html>

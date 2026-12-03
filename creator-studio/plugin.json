@@ -1,0 +1,12 @@
+{
+  "name": "creator-studio",
+  "displayName": "Creator Studio",
+  "version": "1.0.0",
+  "description": "End-to-end multi-model video production studio: channel onboarding, portable Creator Passport, YT/TikTok trend research, Carbon deep-grill pre-production, Opus 2D/2.5D/3D motion graphics, and Neon Editroom multi-track assembly.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Initialize this channel project (or crawl my attached Creator Kit)",
+    "Start a new video in this channel and grill me on the creative brief",
+    "Research the top 10 most-viewed videos in my niche on YouTube and TikTok"
+  ]
+}
