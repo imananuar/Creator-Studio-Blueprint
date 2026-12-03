@@ -1,0 +1,20 @@
+{
+  "name": "creator-studio-blueprint",
+  "version": "1.0.0",
+  "description": "A multi-model AI video production workflow for [Antigravity](https://antigravity.google), packaged as a global plugin. One creative brief goes through **Gemini Carbon** (creative direction and copy), **Claude Opus** (motion graphics) and **Gemini Neon** (editing in Editroom), and comes out as finished 9:16 and/or 16:9 videos on an editable timeline.",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "gsap": "^3.15.1",
+    "hyperframes": "^0.10.10",
+    "three": "^0.187.0"
+  }
+}

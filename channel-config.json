@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.0.0",
+  "channel_name": "MalayAnnal",
+  "channel_status": "brand_new",
+  "topic_scope": "Malaysian & Nusantara history — politics, Nusantara history, Malay history, Malaysian history, business & economic history, and historical deep dives",
+  "target_audience": "Malaysian and Nusantara viewers interested in accessible, visually engaging historical documentaries covering politics, heritage, and business history",
+  "language": {
+    "primary": "Bahasa Malaysia",
+    "style": "Conversational, engaging documentary style — natural modern BM with occasional English terms"
+  },
+  "brand_palette": {
+    "preset": "Modern Vox Documentary",
+    "primary": "#111111",
+    "secondary": "#E8C547",
+    "accent": "#F7F5F0"
+  },
+  "personal_branding_allowed": true,
+  "default_deliverables": {
+    "mode": "both",
+    "long_form": {
+      "aspect_ratio": "16:9",
+      "target_duration_minutes": [8, 15]
+    },
+    "short_form": {
+      "aspect_ratio": "9:16",
+      "target_duration_seconds": [45, 90]
+    }
+  },
+  "motion_vibe_tier": "tier2_three_25d",
+  "pillars": [
+    "nusantara-malay-history"
+  ],
+  "audio_sources": [
+    "brand-kit/audio"
+  ],
+  "audio_index": "brand-kit/audio-index.json"
+}
