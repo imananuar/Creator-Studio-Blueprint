@@ -40,6 +40,19 @@ else
   echo "[MISSING] /Applications/Editroom.app"
 fi
 
+echo "--- Optional Research & Motion Power-Ups ---"
+if [[ -d "$HOME/.agents/skills/last30days" || -d ".agents/skills/last30days" ]]; then
+  echo "[OK] last30days skill installed (30-day multi-platform pulse)"
+else
+  echo "[OPTIONAL] last30days not installed (enable: npx skills add mvanhorn/last30days-skill)"
+fi
+
+if command -v agent-reach >/dev/null 2>&1; then
+  echo "[OK] agent-reach CLI available (walled-garden URL reader)"
+else
+  echo "[OPTIONAL] agent-reach not installed (enable via uv, NOT PyPI: uv tool install https://github.com/Panniantong/Agent-Reach/archive/refs/tags/v1.6.0.zip && agent-reach setup)"
+fi
+
 if [[ "$TIER" == "tier1_vox_gsap" || "$TIER" == "tier2_three_25d" ]]; then
   if [[ -f "package.json" ]] && grep -q "gsap" package.json 2>/dev/null; then
     echo "[OK] GSAP configured in project package.json"

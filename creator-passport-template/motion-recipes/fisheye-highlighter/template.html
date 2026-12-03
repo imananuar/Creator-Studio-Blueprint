@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Fisheye Spec & Highlighter Sweep Recipe</title>
+  <link rel="stylesheet" href="../brand-tokens.css" />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      width: 100vw;
+      height: 100vh;
+      overflow: hidden;
+      background: var(--brand-primary);
+      font-family: var(--font-display);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      perspective: 1100px;
+    }
+    .screen-card {
+      width: 84%;
+      max-width: 960px;
+      background: var(--brand-surface);
+      color: var(--brand-text);
+      border-radius: 20px;
+      padding: 48px;
+      box-shadow: 0 32px 80px rgba(0, 0, 0, 0.55);
+      transform: rotateX(6deg) rotateY(-4deg) scale(1.04);
+      position: relative;
+    }
+    .screen-card::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border-radius: 20px;
+      background: radial-gradient(circle at center, transparent 58%, rgba(0, 0, 0, 0.22) 100%);
+      pointer-events: none;
+    }
+    .source-tag {
+      font-family: var(--font-mono);
+      font-size: clamp(16px, 2vmin, 24px);
+      color: var(--brand-muted);
+      margin-bottom: 18px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+    .quote-line {
+      font-size: clamp(30px, 4.4vmin, 56px);
+      font-weight: 800;
+      line-height: 1.28;
+    }
+    .hl {
+      background: linear-gradient(120deg, var(--brand-secondary) 0%, var(--brand-secondary) 100%);
+      background-repeat: no-repeat;
+      background-size: 0% 88%;
+      background-position: 0 85%;
+      padding: 0 8px;
+      border-radius: 6px;
+      color: var(--brand-primary);
+    }
+  </style>
+</head>
+<body>
+  <div class="screen-card" id="card">
+    <div class="source-tag" id="source">OFFICIAL SPEC SHEET</div>
+    <p class="quote-line">
+      Key claim appears here with a
+      <span class="hl" id="highlight">highlighted proof metric</span>
+      that sweeps in on the spoken keyword.
+    </p>
+  </div>
+  <!-- Opus animates card push-in + .hl background-size: 100% 88% via window.__setFrame(frame, fps) -->
+</body>
+</html>

@@ -75,7 +75,7 @@ flowchart TD
     AutoContext --> EntryChoice{"What do you want to do today?"}
 
     EntryChoice -->|"New Channel / New Job"| Init["Skill: studio-init (Crawl Attached Passport if given -> Ask Only Company Gaps)"]
-    EntryChoice -->|"Scout trends or save reference"| Res["Skill: studio-research (Isolated Subagent -> trend-digest.md / Passport style-cards)"]
+    EntryChoice -->|"Scout trends or save reference"| Res["Skill: studio-research (3-Engine: last30days + Agent-Reach + yt-dlp/Browser -> trend-digest & style-cards)"]
     EntryChoice -->|"Pack up for new company/Mac"| Pass["Skill: studio-passport (IP-Clean Audit -> Export Self-Bootstrapping Kit)"]
     EntryChoice -->|"Make a new video"| NewVid["Skill: studio-new-video (Carbon Deep-Dive Grill)"]
 
@@ -97,9 +97,9 @@ flowchart TD
 
     Gate1 -->|"Approved"| Orch["Skill: studio-orchestrate (Sequential Relay Swarm)"]
     Orch --> Opus["Wake Worker 1: motion-designer (Pinned to Opus)"]
-    Opus --> OpusWork["Skill: studio-motion -> Harmonize Personal Miniatures with Company Palette -> Render 1-by-1 + Keyframe QA -> Sleep"]
+    Opus --> OpusWork["Skill: studio-motion -> Shot-Craft Catalog + Halftone Collage/Fisheye + Harmonized Miniatures -> 1-by-1 Keyframe QA -> Sleep"]
     OpusWork --> Neon["Wake Worker 2: video-editor (Pinned to Neon)"]
-    Neon --> NeonWork["Skill: studio-edit -> Cut A-Roll + Audio Ducking (-14 LUFS) + Assemble Editroom V1-V4 & A1-A3 + Export MP4 -> Sleep"]
+    Neon --> NeonWork["Skill: studio-edit -> Cut A-Roll + Audio Ducking (-14 LUFS) + Tactile/Synth SFX + Editroom V1-V4 & A1-A3 -> Sleep"]
     NeonWork --> CarbonQA["Carbon Final QA + Retention Audit + Platform Copy Pack"]
     CarbonQA --> Gate2[["GATE 2: Final Delivery (Open in Editroom for Tweaks)"]]
 

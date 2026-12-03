@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Editorial Halftone Paper-Collage B-Roll Recipe</title>
+  <link rel="stylesheet" href="../brand-tokens.css" />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      width: 100vw;
+      height: 100vh;
+      overflow: hidden;
+      background-color: var(--brand-bg);
+      background-image:
+        radial-gradient(rgba(15, 23, 42, 0.14) 1.2px, transparent 1.2px),
+        linear-gradient(to right, var(--grid-line) 1px, transparent 1px);
+      background-size: 16px 16px, 64px 64px;
+      font-family: var(--font-display);
+      color: var(--brand-text);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 8vw;
+    }
+    .collage-stage {
+      position: relative;
+      width: 100%;
+      max-width: 920px;
+      display: flex;
+      flex-direction: column;
+      gap: 28px;
+    }
+    .paper-strip {
+      background: var(--brand-surface);
+      border: 4px solid var(--brand-primary);
+      padding: 24px 32px;
+      box-shadow: 12px 12px 0 var(--brand-primary);
+      transform: rotate(-1.5deg);
+    }
+    .paper-strip.accent {
+      background: var(--brand-secondary);
+      color: var(--brand-primary);
+      transform: rotate(1.2deg);
+      align-self: flex-end;
+    }
+    .headline {
+      font-size: clamp(38px, 6vmin, 78px);
+      font-weight: 900;
+      line-height: 1.05;
+      letter-spacing: -0.03em;
+      text-transform: uppercase;
+    }
+    .sub {
+      font-family: var(--font-mono);
+      font-size: clamp(20px, 2.6vmin, 32px);
+      font-weight: 700;
+    }
+    .cutout-slot {
+      position: relative;
+      align-self: center;
+      filter: contrast(1.18) saturate(0.85) drop-shadow(10px 10px 0 var(--brand-primary));
+    }
+  </style>
+</head>
+<body>
+  <div class="collage-stage" id="stage">
+    <div class="paper-strip" id="strip-top">
+      <div class="headline">SHARP VISUAL METAPHOR</div>
+    </div>
+    <div class="cutout-slot" id="cutout-hero">
+      <!-- Opus injects segmented cutout PNG or editorial visual here -->
+    </div>
+    <div class="paper-strip accent" id="strip-bottom">
+      <div class="sub">KEY STAT / PUNCHLINE</div>
+    </div>
+  </div>
+  <!-- Opus drives GSAP timeline deterministically via window.__setFrame(frame, fps) -->
+</body>
+</html>
